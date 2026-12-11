@@ -1,0 +1,30 @@
+{
+  "client_id": "https://palmater.ca/openclaw-client.json",
+  "client_name": "OpenClaw (Jed Palmater)",
+  "redirect_uris": [
+    "https://wolverine.taildc579d.ts.net:8443/oauth/mcp/callback",
+    "http://127.0.0.1:18789/oauth/mcp/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "accountdetailed:read transactions:read investments:read offline_access",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "n49xJRHzZcLDJA_E1z0v9zZM8qBfWCPK7SMg1TXGvAU",
+        "y": "yKt539nS1XUtM0DSe6t6T54pWDHlDn3hFdR6kPADUGU",
+        "alg": "ES256",
+        "use": "sig",
+        "kid": "openclaw-2026"
+      }
+    ]
+  }
+}
