@@ -282,8 +282,6 @@ exclude:
   - README.md
   - screenshot.png
   - docs/
-  # Setting exclude replaces Jekyll 3's defaults, so keep installed gems out
-  - vendor/
 
 plugins:
   - jekyll-paginate
