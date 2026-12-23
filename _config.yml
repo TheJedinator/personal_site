@@ -12,6 +12,9 @@
 # Name of website
 title: Jed Palmater
 
+# Public address of the site, used for absolute links (RSS, canonical, social previews)
+url: "https://palmater.ca"
+
 # Your name to show in the footer
 author: Jed Palmater
 remove-ads: true
